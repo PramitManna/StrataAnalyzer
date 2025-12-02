@@ -1,4 +1,5 @@
 import os
+import hashlib
 from typing import List, Dict, Any
 from unstructured.partition.pdf import partition_pdf
 from unstructured.chunking.title import chunk_by_title
@@ -7,6 +8,48 @@ from langchain_openai import ChatOpenAI, OpenAIEmbeddings
 from langchain_chroma import Chroma
 from langchain_core.messages import HumanMessage
 import json
+
+INGESTION_CACHE_FILE = "ingestion_cache.json"
+
+def compute_pdf_hash(file_path: str) -> str:
+    """Compute SHA256 hash of PDF file for caching"""
+    sha256_hash = hashlib.sha256()
+    with open(file_path, "rb") as f:
+        for byte_block in iter(lambda: f.read(4096), b""):
+            sha256_hash.update(byte_block)
+    return sha256_hash.hexdigest()
+
+def load_ingestion_cache() -> Dict[str, Any]:
+    """Load the ingestion cache from disk"""
+    if os.path.exists(INGESTION_CACHE_FILE):
+        try:
+            with open(INGESTION_CACHE_FILE, 'r') as f:
+                return json.load(f)
+        except:
+            return {}
+    return {}
+
+def save_ingestion_cache(cache: Dict[str, Any]):
+    """Save the ingestion cache to disk"""
+    with open(INGESTION_CACHE_FILE, 'w') as f:
+        json.dump(cache, f, indent=2)
+
+def is_pdf_already_ingested(file_path: str) -> bool:
+    """Check if this PDF has already been ingested"""
+    pdf_hash = compute_pdf_hash(file_path)
+    cache = load_ingestion_cache()
+    return pdf_hash in cache
+
+def mark_pdf_as_ingested(file_path: str, filename: str):
+    """Mark this PDF as ingested in the cache"""
+    pdf_hash = compute_pdf_hash(file_path)
+    cache = load_ingestion_cache()
+    cache[pdf_hash] = {
+        "filename": filename,
+        "ingested_at": str(os.path.getctime(file_path)),
+        "file_size": os.path.getsize(file_path)
+    }
+    save_ingestion_cache(cache)
 
 def partition_document(file_path: str):
     """Extract elements from PDF using unstructured"""
@@ -199,10 +242,31 @@ def create_vector_store(documents, persist_directory="db_chroma"):
     print(f"✅ Vector store created and saved to {persist_directory}")
     return vectorstore
 
-def process_document(file_path: str, persist_directory: str = "db_chroma"):
-    """Run the complete ingestion pipeline"""
+def process_document(file_path: str, persist_directory: str = "db_chroma", force_reprocess: bool = False):
+    """Run the complete ingestion pipeline with caching"""
+    filename = os.path.basename(file_path)
+    
+    # Check if already ingested
+    if not force_reprocess and is_pdf_already_ingested(file_path):
+        print(f"✅ PDF '{filename}' already ingested. Skipping ingestion pipeline.")
+        print(f"💡 Loading existing vector store from {persist_directory}")
+        
+        # Load existing vector store
+        embedding_model = OpenAIEmbeddings(model="text-embedding-3-small")
+        db = Chroma(
+            persist_directory=persist_directory,
+            embedding_function=embedding_model
+        )
+        return db
+    
+    print(f"📄 Processing new PDF: {filename}")
     elements = partition_document(file_path)
     chunks = create_chunks_by_title(elements)
     summarised_chunks = summarise_chunks(chunks)
     db = create_vector_store(summarised_chunks, persist_directory=persist_directory)
+    
+    # Mark as ingested
+    mark_pdf_as_ingested(file_path, filename)
+    print(f"✅ PDF '{filename}' marked as ingested in cache")
+    
     return db

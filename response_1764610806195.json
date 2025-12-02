@@ -1,0 +1,279 @@
+{
+  "categories": {
+    "building_overview": {
+      "questions_count": 4,
+      "insights": [
+        {
+          "question": "What is the strata plan number and building name?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"strata_info\": [\n    {\n      \"strata_plan_number\": \"EPS6618\",\n      \"building_name\": \"JUNEAU\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"STRATA CORPORATION EPS6618 “JUNEAU” 4465 JUNEAU STREET BURNABY, B.C.\"\n    }\n  ]\n}\n```"
+          }
+        },
+        {
+          "question": "What is the complete address including city, province, and postal code?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"complete_address\": {\n    \"address\": \"1177 West Hastings Street, Suite 200\",\n    \"city\": \"Vancouver\",\n    \"province\": \"British Columbia\",\n    \"postal_code\": \"V6E 2K3\"\n  },\n  \"confidence_score\": 1,\n  \"source_snippet\": \"Address: 1177 West Hastings Street, Suite 200, Vancouver, British Columbia V6E 2K3\"\n}\n```"
+          }
+        },
+        {
+          "question": "How many units and floors are in the building? What type of building is it?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"building_info\": {\n    \"units\": null,\n    \"floors\": null,\n    \"building_type\": null,\n    \"confidence_score\": 0.0,\n    \"source_snippet\": \"This document outlines important regulations and procedures related to moving in and out of a building managed by a Strata Corporation...\"\n  }\n}\n```"
+          }
+        },
+        {
+          "question": "When was the building constructed or built?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"building_construction\": {\n    \"constructed_date\": null,\n    \"confidence_score\": 0,\n    \"source_snippet\": \"null\"\n  }\n}\n```"
+          }
+        }
+      ]
+    },
+    "insurance": {
+      "questions_count": 4,
+      "insights": [
+        {
+          "question": "What is the strata insurance deductible amount for owners?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"strata_insurance_deductible\": [\n    {\n      \"deductible_amount\": {\n        \"min\": 1000,\n        \"max\": 500000\n      },\n      \"status\": \"MONITORING\",\n      \"confidence_score\": 0.9,\n      \"source_snippet\": \"Strata deductibles can be as low as $1000 and as high as $500000.\"\n    }\n  ]\n}\n```"
+          }
+        },
+        {
+          "question": "What are the insurance chargeback and deductible policies?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"insurance_policies\": [\n    {\n      \"type\": \"Equipment Breakdown Coverage\",\n      \"deductible\": 1000,\n      \"coverage_limit\": 76610000,\n      \"deductible_waiver\": {\n        \"threshold\": 25000,\n        \"waiver\": true\n      },\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"Deductible of $1,000 with a coverage limit of $76,610,000. Deductible waiver for losses exceeding $25,000.\"\n    },\n    {\n      \"type\": \"Extra Expense Coverage\",\n      \"deductible\": null,\n      \"coverage_limit\": 1000000,\n      \"waiting_period\": \"24 hours\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"100% available in the first month with a 24-hour waiting period, limit of $1,000,000.\"\n    },\n    {\n      \"type\": \"Additional Living Expenses\",\n      \"deductible\": null,\n      \"per_unit_limit\": 25000,\n      \"annual_aggregate_limit\": 1000000,\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"Per unit limit of $25,000, annual aggregate limit of $1,000,000.\"\n    },\n    {\n      \"type\": \"Pollution Liability\",\n      \"deductible\": 25000,\n      \"coverage_limit\": 5000000,\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"Deductible of $25,000 per event, with an aggregate policy limit of $5,000,000.\"\n    },\n    {\n      \"type\": \"Volunteer Accident Coverage\",\n      \"deductible\": null,\n      \"coverage_limit\": 1000000,\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"Maximum limit of loss as per policy wordings, with a limit of $1,000,000.\"\n    },\n    {\n      \"type\": \"Legal Expenses\",\n      \"deductible\": 0,\n      \"annual_aggregate_limit\": 5000000,\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"No deductible per event, annual aggregate limit of $5,000,000.\"\n    },\n    {\n      \"type\": \"Terrorism Coverage\",\n      \"deductible\": 1000,\n      \"annual_aggregate_limit\": 350000,\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"Deductible of $1,000 per occurrence, annual aggregate limit of $350,000.\"\n    },\n    {\n      \"type\": \"Commercial General Liability\",\n      \"deductible\": 1000,\n      \"coverage_limit\": 30000000,\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"Deductible for Bodily Injury & Property Damage is $1,000 with a limit of $30,000,000.\"\n    },\n    {\n      \"type\": \"Condominium Directors & Officers Liability\",\n      \"deductible\": 0,\n      \"coverage_limit\": 20000000,\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"Claims Made Form, including Property Manager, has no deductible and a $20,000,000 limit.\"\n    },\n    {\n      \"type\": \"Blanket Glass Coverage\",\n      \"deductible\": {\n        \"residential\": 100,\n        \"commercial\": 250,\n        \"canopy\": 1000\n      },\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"Residential deductible is $100, Blanket Commercial is $250, and Canopy is $1,000.\"\n    },\n    {\n      \"type\": \"Property Insurance\",\n      \"appraisal_date\": \"2022-06-10\",\n      \"total_property_value\": 76610000,\n      \"deductibles\": {\n        \"lock_key\": 2500,\n        \"all_risks\": 25000,\n        \"sewer_backup\": 50000,\n        \"water_damage\": 50000\n      },\n      \"earthquake_coverage\": {\n        \"deductible\": {\n          \"percentage\": 10,\n          \"minimum\": 100000\n        },\n        \"coverage\": \"100% of Policy Limit\"\n      },\n      \"flood_coverage\": {\n        \"deductible\": 50000,\n        \"coverage\": \"100% of Policy Limit\"\n      },\n      \"additional_living_expenses\": {\n        \"per_unit\": 50000,\n        \"annual_aggregate\": 1000000\n      },\n      \"excess_property_extensions\": {\n        \"limit\": 5000000,\n        \"exclusions\": [\"earthquake damage\"]\n      },\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"Total Property Value: $76,610,000. Deductibles: Lock & Key - $2,500; All Risks - $25,000; Sewer Backup - $50,000; Water Damage - $50,000.\"\n    },\n    {\n      \"type\": \"Crime Insurance\",\n      \"employee_dishonesty\": {\n        \"deductible\": 0,\n        \"coverage_limit\": 1000000\n      },\n      \"broad_form_money_and_securities\": {\n        \"deductible\": 0,\n        \"coverage_limit\": 10000\n      },\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"Employee Dishonesty: Nil deductible, $1,000,000 limit. Broad Form Money and Securities: Nil deductible, $10,000 limit.\"\n    }\n  ]\n}\n```"
+          }
+        },
+        {
+          "question": "What are the building insurance policy coverage limits?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"building_insurance_policy_coverage_limits\": [\n    {\n      \"coverage_type\": \"Building Insurance\",\n      \"coverage_limit\": 70935000,\n      \"deductibles\": {\n        \"earthquake\": {\n          \"percentage\": 15,\n          \"minimum\": 250000\n        },\n        \"flood\": 150000,\n        \"water_related_damages\": 150000,\n        \"sewer_back_up_damage\": 150000,\n        \"glass\": 100,\n        \"lock_and_key\": 2500,\n        \"all_risks\": 75000,\n        \"general_liability\": 1000,\n        \"equipment_breakdown\": 1000,\n        \"environmental_liability\": 25000,\n        \"terrorism\": 1000\n      }\n    }\n  ],\n  \"confidence_score\": 1,\n  \"source_snippet\": \"The building is currently insured for $70,935,000 with the following deductibles: 15% for earthquake (minimum $250,000); $150,000 for flood; $150,000 for water-related damages; $150,000 for sewer back-up damage; $100 for glass; $2,500 for lock and key; $75,000 for all risks; $1,000 for general liability; $1,000 for equipment breakdown; $25,000 for environmental liability; $1,000 for terrorism.\"\n}\n```"
+          }
+        },
+        {
+          "question": "What warranty requirements or conditions exist?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"warranty_requirements\": [\n    {\n      \"requirement\": \"Owners must provide at least 10 business days’ written notice to the strata corporation before carrying out maintenance, repairs, or replacements on TEU Units.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"provide at least 10 business days’ written notice to the strata corporation of its intention to carry out the Works\"\n    },\n    {\n      \"requirement\": \"Owners must use a repair company approved by the strata corporation for any Works on TEU Units.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"use a repair company approved by the strata corporation to carry out such Works\"\n    },\n    {\n      \"requirement\": \"All Owners of Strata Plan EPS6618 must have at least $1,000,000 liability insurance prior to completion of purchase or occupancy.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"must have at least $1,000,000 liability insurance prior to completion of purchase, or occupancy\"\n    },\n    {\n      \"requirement\": \"Owners must show proof of individual contents insurance to the Strata Corporation by September 1st of each year.\",\n      \"status\": \"MONITORING\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"must show proof of insurance to the Strata Corporation by September 1st of each year\"\n    },\n    {\n      \"requirement\": \"An Owner must pay the insurance deductible portion of any insurance claim filed by the Strata Corporation within sixty (60) days of the written issuance of the charge.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"must pay the insurance deductible portion of any insurance claim filed by the Strata Corporation within sixty (60) days\"\n    }\n  ]\n}\n```"
+          }
+        }
+      ]
+    },
+    "financials": {
+      "questions_count": 5,
+      "insights": [
+        {
+          "question": "What is the total operating budget and annual expenses?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"total_operating_budget\": {\n    \"approved\": 810950,\n    \"actual\": 862694,\n    \"proposed\": 904931,\n    \"fiscal_year\": \"2021/2022\"\n  },\n  \"annual_expenses\": {\n    \"approved\": 892045,\n    \"actual\": 943789,\n    \"proposed\": 995424,\n    \"fiscal_year\": \"2021/2022\"\n  },\n  \"confidence_score\": 1,\n  \"source_snippet\": \"Total Operating Expenses: $810,950 approved for 2021/2022, actual $862,694, proposed $904,931 for 2022/2023. Total Expenses and Transfers: $892,045 approved for 2021/2022, actual $943,789, proposed $995,424 for 2022/2023.\"\n}\n```"
+          }
+        },
+        {
+          "question": "What is the current reserve fund balance?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"reserve_fund_balance\": {\n    \"amount\": 193529.29,\n    \"date\": \"July 31, 2022\",\n    \"confidence_score\": 1,\n    \"source_snippet\": \"Contingency Reserve Fund: $193,529.29\"\n  }\n}\n```"
+          }
+        },
+        {
+          "question": "What is the monthly strata fee and reserve contribution?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"monthly_strata_fee\": {\n    \"operating_fund_contribution\": {\n      \"min\": 306.90,\n      \"max\": 1150.25,\n      \"confidence\": 1,\n      \"source_snippet\": \"The operational fund contributions range from $306.90 to $1,149.25.\"\n    },\n    \"crf_fund_contribution\": {\n      \"min\": 30.81,\n      \"max\": 115.37,\n      \"confidence\": 1,\n      \"source_snippet\": \"The CRF fund contributions range from $30.81 to $115.37.\"\n    },\n    \"total_strata_fee\": {\n      \"min\": 337.71,\n      \"max\": 1264.62,\n      \"confidence\": 1,\n      \"source_snippet\": \"Total strata fees for each suite range from $337.71 to $1,264.62.\"\n    }\n  }\n}\n```"
+          }
+        },
+        {
+          "question": "Have there been any strata fee increases? What is the history?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"strata_fee_increases\": [\n    {\n      \"unit\": \"TH5\",\n      \"operating_fund_contribution\": 835.82,\n      \"crf_fund_contribution\": 83.91,\n      \"total_strata_fee\": 919.73,\n      \"fiscal_year\": \"2022/2023\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"The document lists strata units by suite numbers, including townhouses (TH) and apartment units.\"\n    },\n    {\n      \"unit\": \"202\",\n      \"operating_fund_contribution\": 313.43,\n      \"crf_fund_contribution\": 31.46,\n      \"total_strata_fee\": 344.90,\n      \"fiscal_year\": \"2022/2023\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"Example data points include: Suite 202: Unit Entitlement 48, Oper Fund Contribution $313.43, CRF Fund Contribution $31.46, Total Strata Fee $344.90.\"\n    },\n    {\n      \"unit\": \"1401\",\n      \"operating_fund_contribution\": 555.04,\n      \"crf_fund_contribution\": 55.72,\n      \"total_strata_fee\": 610.76,\n      \"fiscal_year\": \"2022/2023\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"Example data points include: Unit 1401 has an Operating Fund Contribution of $555.04 and a CRF Fund Contribution of $55.72, resulting in a total strata fee of $610.76.\"\n    }\n  ],\n  \"historical_fee_data\": null\n}\n```"
+          }
+        },
+        {
+          "question": "Are there any special levies or assessments planned or approved?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"special_levies\": [\n    {\n      \"total_operating_deficit\": 43013,\n      \"payment_due_date\": \"2022-12-01\",\n      \"suite_number\": \"2002\",\n      \"unit_entitlement\": 47,\n      \"amount_due\": 175.73,\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"The document provides a detailed breakdown of the special levy amounts due from various strata units, with payments scheduled for December 1, 2022.\"\n    },\n    {\n      \"total_operating_deficit\": 43013,\n      \"payment_due_date\": \"2022-12-01\",\n      \"suite_number\": \"2202\",\n      \"unit_entitlement\": 145,\n      \"amount_due\": 542.15,\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"The document provides a detailed breakdown of the special levy amounts due from various strata units, with payments scheduled for December 1, 2022.\"\n    },\n    {\n      \"total_operating_deficit\": 43013,\n      \"payment_due_date\": \"2022-12-01\",\n      \"suite_number\": \"2301\",\n      \"unit_entitlement\": 176,\n      \"amount_due\": 658.06,\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"The document provides a detailed breakdown of the special levy amounts due from various strata units, with payments scheduled for December 1, 2022.\"\n    }\n  ]\n}\n```"
+          }
+        }
+      ]
+    },
+    "reserve_forecast": {
+      "questions_count": 5,
+      "insights": [
+        {
+          "question": "What major capital projects are planned in the reserve fund study?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"major_capital_projects\": [\n    {\n      \"project_name\": \"2-Year Warranty Report\",\n      \"budget\": 15000,\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"the Owners of Strata Corporation EPS6618 – “Juneau”, do hereby APPROVE a withdrawal of up to $15,000 from the Contingency Reserve Fund to finance the project.\"\n    }\n  ]\n}\n```"
+          }
+        },
+        {
+          "question": "What are the projected costs for future building projects?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"projected_costs\": [\n    {\n      \"category\": \"Maintenance\",\n      \"proposed_budget\": 229919,\n      \"fiscal_year\": \"2022/2023\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"Total Maintenance: Approved budget of $189,150, actual expenditure of $203,633, proposed budget increased to $229,919.\"\n    },\n    {\n      \"category\": \"Utilities\",\n      \"proposed_budget\": 350250,\n      \"fiscal_year\": \"2022/2023\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"Total Utilities: Approved budget of $311,500, actual expenditure of $338,850, proposed budget increased to $350,250.\"\n    },\n    {\n      \"category\": \"Total Operating Expenses\",\n      \"proposed_budget\": 904931,\n      \"fiscal_year\": \"2022/2023\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"Total Operating Expenses: $810,950 approved for 2021/2022, actual $862,694, proposed $904,931 for 2022/2023.\"\n    },\n    {\n      \"category\": \"Total Expenses and Transfers\",\n      \"proposed_budget\": 995424,\n      \"fiscal_year\": \"2022/2023\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"Total Expenses and Transfers: $892,045 approved for 2021/2022, actual $943,789, proposed $995,424 for 2022/2023.\"\n    }\n  ]\n}\n```"
+          }
+        },
+        {
+          "question": "When is balcony replacement planned and what is the estimated cost?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"balcony_replacement\": {\n    \"planned_date\": null,\n    \"estimated_cost\": null,\n    \"status\": \"MONITORING\",\n    \"confidence_score\": 0.0,\n    \"source_snippet\": \"No information regarding balcony replacement plans or costs is provided in the text.\"\n  }\n}\n```"
+          }
+        },
+        {
+          "question": "Are plumbing or re-piping upgrades planned? When and what cost?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"plumbing_re_piping_upgrades\": {\n    \"planned\": null,\n    \"when\": null,\n    \"cost\": null,\n    \"status\": \"MONITORING\",\n    \"confidence_score\": 0.0,\n    \"source_snippet\": \"The document provides a detailed financial overview of the strata's budgetary allocations and expenditures for the fiscal years 2021/2022 and 2022/2023.\"\n  }\n}\n```"
+          }
+        },
+        {
+          "question": "When is roof replacement scheduled and what is the timeline?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"roof_replacement\": {\n    \"scheduled_date\": null,\n    \"timeline\": null,\n    \"status\": \"MONITORING\",\n    \"confidence_score\": 0.0,\n    \"source_snippet\": \"This document contains a detailed financial schedule related to a special levy for the Strata Plan EPS6618...\"\n  }\n}\n```"
+          }
+        }
+      ]
+    },
+    "bylaws": {
+      "questions_count": 6,
+      "insights": [
+        {
+          "question": "What are the rules for pets? What pets are allowed and what are the restrictions?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"pet_rules\": {\n    \"allowed_pets\": [\n      {\n        \"type\": \"fish or other small aquarium animals\",\n        \"quantity\": \"reasonable number\"\n      },\n      {\n        \"type\": \"small caged mammals\",\n        \"quantity\": \"reasonable number\"\n      },\n      {\n        \"type\": \"caged birds\",\n        \"quantity\": \"up to 2\"\n      },\n      {\n        \"type\": \"dogs\",\n        \"quantity\": \"up to 2\"\n      },\n      {\n        \"type\": \"cats\",\n        \"quantity\": \"up to 2\"\n      },\n      {\n        \"type\": \"combination of dogs and cats\",\n        \"quantity\": \"1 dog and 1 cat\"\n      }\n    ],\n    \"restrictions\": [\n      {\n        \"restriction\": \"Pets must be leashed or otherwise secured on common property\",\n        \"confidence\": 1,\n        \"source_snippet\": \"An owner, tenant or occupant must ensure that all animals are leashed or otherwise secured when on the common property or on land that is a common asset.\"\n      },\n      {\n        \"restriction\": \"Pet owners are responsible for their pets' behavior and clean-up\",\n        \"confidence\": 1,\n        \"source_snippet\": \"The owners of pets will be fully responsible for the behavior of their pets within the development.\"\n      },\n      {\n        \"restriction\": \"Pets must be accompanied at all times in Outdoor Amenity Areas\",\n        \"confidence\": 1,\n        \"source_snippet\": \"pets must be accompanied at all times while within the Outdoor Amenity Area.\"\n      }\n    ]\n  }\n}\n```"
+          }
+        },
+        {
+          "question": "What are the rules about smoking? Where is smoking allowed or prohibited?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"smoking_rules\": [\n    {\n      \"location\": \"common property\",\n      \"status\": \"PROHIBITED\",\n      \"confidence\": 1,\n      \"source_snippet\": \"Smoking or Vaping is not permitted anywhere in or on common property.\"\n    },\n    {\n      \"location\": \"Social Lounge\",\n      \"status\": \"PROHIBITED\",\n      \"confidence\": 1,\n      \"source_snippet\": \"No smoking (including vaping) is permitted in any areas of the Social Lounge.\"\n    },\n    {\n      \"location\": \"Meeting Room\",\n      \"status\": \"PROHIBITED\",\n      \"confidence\": 1,\n      \"source_snippet\": \"No liquor or smoking is permitted in the Meeting Room.\"\n    }\n  ]\n}\n```"
+          }
+        },
+        {
+          "question": "What are the rental and tenancy rules? Can owners rent their units?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"rental_and_tenancy_rules\": [\n    {\n      \"rule\": \"An owner, tenant or occupant must not use or permit the use of all or part of a residential strata lot as short-term accommodation for a period of less than 30 consecutive days.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"An owner, tenant or occupant must not use or permit the use of all or part of a residential strata lot as short-term accommodation for a period of less than 30 consecutive days.\"\n    },\n    {\n      \"rule\": \"An owner must repair and maintain the owner's strata lot, except for repair and maintenance that is the responsibility of the strata corporation under these bylaws.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"An owner must repair and maintain the owner's strata lot, except for repair and maintenance that is the responsibility of the strata corporation under these bylaws.\"\n    },\n    {\n      \"rule\": \"The owners of pets will be fully responsible for the behavior of their pets within the development.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"The owners of pets will be fully responsible for the behavior of their pets within the development.\"\n    }\n  ],\n  \"can_owners_rent_units\": {\n    \"can_rent\": false,\n    \"confidence_score\": 1,\n    \"source_snippet\": \"An owner, tenant or occupant must not use or permit the use of all or part of a residential strata lot as short-term accommodation for a period of less than 30 consecutive days.\"\n  }\n}\n```"
+          }
+        },
+        {
+          "question": "What are the short-term rental and Airbnb rules?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"short_term_rental_rules\": [\n    {\n      \"rule\": \"Strata lots cannot be used for vacation, travel, or temporary accommodation (such as Airbnb or Vacation Rental By Owner) for any period of time.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"(b) permit any strata lot or part thereof to be used or occupied as vacation, travel or temporary accommodation (such as Airbnb or Vacation Rental By Owner) for any period of time;\"\n    },\n    {\n      \"rule\": \"Advertising or marketing strata lots for vacation, travel, or temporary accommodation is prohibited.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"(c) directly or indirectly advertise, market, promote or license for use any strata lot or part thereof as vacation, travel or temporary accommodation (such as Airbnb or Vacation Rental By Owner) for any period of time.\"\n    },\n    {\n      \"rule\": \"Using a strata lot as short-term accommodation for less than 30 consecutive days is prohibited.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"(5) An owner, tenant or occupant must not use or permit the use of all or part of a residential strata lot as short-term accommodation for a period of less than 30 consecutive days.\"\n    },\n    {\n      \"rule\": \"Violating the short-term accommodation rules may result in a fine of up to $1,000 per day.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"(d) An owner, tenant or occupant who uses a strata lot as short-term accommodation in contravention of subsection 3.5 of this bylaw may be subject to a fine of up to $1,000 per day.\"\n    }\n  ]\n}\n```"
+          }
+        },
+        {
+          "question": "What are the move-in and move-out fees and procedures?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"move_in_out_fees_procedures\": [\n    {\n      \"fee_type\": \"refundable deposit\",\n      \"amount\": 300.00,\n      \"payment_method\": \"cash/cheque\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1.0,\n      \"source_snippet\": \"A refundable deposit of $300.00 in cash / cheque shall be deposited to the Building\"\n    },\n    {\n      \"fee_type\": \"move-in fee\",\n      \"amount\": 200.00,\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1.0,\n      \"source_snippet\": \"there is a move-in and move-out fee of $200 each, totaling $400\"\n    },\n    {\n      \"fee_type\": \"move-out fee\",\n      \"amount\": 200.00,\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1.0,\n      \"source_snippet\": \"there is a move-in and move-out fee of $200 each, totaling $400\"\n    },\n    {\n      \"procedure\": \"appointment with Building Manager\",\n      \"notice_period\": \"72 hours\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1.0,\n      \"source_snippet\": \"A minimum of 72 hours advance notice shall be given to the Building Manager about any move in or move out\"\n    },\n    {\n      \"procedure\": \"moving hours\",\n      \"hours\": \"9:00 a.m. to 5:00 p.m. on Mondays to Fridays and 10:00 a.m. to 3:00 p.m. on Saturdays\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1.0,\n      \"source_snippet\": \"Moves are restricted to the hours between 9:00 a.m. to 5:00 p.m. on Mondays to Fridays and between 10:00 a.m. to 3:00 p.m. on Saturdays\"\n    },\n    {\n      \"procedure\": \"elevator use\",\n      \"requirement\": \"floor mats and wall pads installed\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1.0,\n      \"source_snippet\": \"An elevator without floor mats and wall pads installed to protect the elevator floor and walls shall not be allowed to be used for moving\"\n    },\n    {\n      \"procedure\": \"lobby door management\",\n      \"requirement\": \"one person attending at the lobby door or keep all lobby doors closed and locked when unattended\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1.0,\n      \"source_snippet\": \"A moving party shall allocate one person attending at the lobby door (or back lobby door) at all time\"\n    }\n  ]\n}\n```"
+          }
+        },
+        {
+          "question": "What are the BBQ and balcony use rules?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"BBQ_and_Balcony_Use_Rules\": [\n    {\n      \"rule\": \"Hot tubs or freezers are not permitted on patios, balconies or roof top decks unless written approval is obtained from the Strata Council.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"(1) Hot tubs or freezers are not permitted on patios, balconies or roof top decks unless written approval is obtained from the Strata Council.\"\n    },\n    {\n      \"rule\": \"The only items permitted on the balconies and patios are bona fide patio furniture, plants and propane or gas barbeques.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"(2) The only items permitted on the balconies and patios are bona fide patio furniture, plants and propane or gas barbeques.\"\n    },\n    {\n      \"rule\": \"Balconies or patios are not to be used for storage.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"(2) Balconies or patios are not be used for storage.\"\n    },\n    {\n      \"rule\": \"Nothing should ever be thrown over or caused to drop off a balcony.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"(4) Nothing should ever be thrown over or caused to drop off a balcony.\"\n    },\n    {\n      \"rule\": \"All flower baskets must be hanged on the inside of the railing.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"(3) All flower baskets must be hanged on the inside of the railing.\"\n    },\n    {\n      \"rule\": \"No other items (such as clothing or laundry items) are to be hung over the balcony railing at any time.\",\n      \"status\": \"COMPLETED\",\n      \"confidence_score\": 1,\n      \"source_snippet\": \"(3) No other items (such as clothing or laundry items) are to be hung over the balcony railing at any time.\"\n    }\n  ]\n}\n```"
+          }
+        }
+      ]
+    },
+    "minutes_issues": {
+      "questions_count": 8,
+      "insights": [
+        {
+          "question": "Are there any water leak or water damage issues mentioned?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"water_issues\": [\n    {\n      \"issue_type\": \"water-related damages\",\n      \"deductible\": 150000,\n      \"status\": \"MONITORING\",\n      \"confidence_score\": 0.9,\n      \"source_snippet\": \"• $150,000 for water-related damages;\"\n    },\n    {\n      \"issue_type\": \"water damage deductible responsibility\",\n      \"status\": \"MONITORING\",\n      \"confidence_score\": 0.8,\n      \"source_snippet\": \"Owners should also consult with their homeowner’s insurance to determine if they have the appropriate coverage such as water damage deductible and whether or not they are responsible for paying such deductible due to negligence action by the Owner or the Occupant of the suite.\"\n    }\n  ]\n}\n```"
+          }
+        },
+        {
+          "question": "Is there parkade flooding or water ingress problems?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"parkade_flooding_or_water_ingress\": null,\n  \"confidence_score\": 0,\n  \"source_snippet\": \"No information regarding parkade flooding or water ingress problems is present in the provided text.\"\n}\n```"
+          }
+        },
+        {
+          "question": "What is the roof maintenance and cleaning schedule?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"roof_maintenance_schedule\": null,\n  \"cleaning_schedule\": null,\n  \"status\": \"MONITORING\",\n  \"confidence_score\": 0.8,\n  \"source_snippet\": \"The strata corporation must repair and maintain all of the following: common assets of the strata corporation; common property that has not been designated as limited common property.\"\n}\n```"
+          }
+        },
+        {
+          "question": "Is plumbing re-piping needed or planned?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"plumbing_re_piping\": {\n    \"needed\": null,\n    \"planned\": null,\n    \"status\": null,\n    \"confidence_score\": 0,\n    \"source_snippet\": \"null\"\n  }\n}\n```"
+          }
+        },
+        {
+          "question": "Are there any structural issues with retaining walls or foundations?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"structural_issues\": null,\n  \"confidence_score\": 0.0,\n  \"source_snippet\": \"Are there any structural issues with retaining walls or foundations?\"\n}\n```"
+          }
+        },
+        {
+          "question": "Is elevator repair or modernization needed?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"elevator_repair_needed\": null,\n  \"findings\": [\n    {\n      \"status\": \"MONITORING\",\n      \"confidence_score\": 0.8,\n      \"source_snippet\": \"Contractor is responsible for cleaning the hallways, stairwells and elevator of any dust, dirt, debris, etc. at the end of each working day.\"\n    },\n    {\n      \"status\": \"MONITORING\",\n      \"confidence_score\": 0.8,\n      \"source_snippet\": \"An elevator without floor mats and wall pads installed to protect the elevator floor and walls shall not be allowed to be used for moving.\"\n    }\n  ]\n}\n```"
+          }
+        },
+        {
+          "question": "Are there any legal issues, disputes, or tribunal cases?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"legal_issues\": [\n    {\n      \"status\": \"OPEN\",\n      \"description\": \"The Strata Corporation may proceed under the Small Claims Act to recover money owing from an Owner.\",\n      \"confidence_score\": 0.9,\n      \"source_snippet\": \"The Strata Corporation may proceed under the Small Claims Act, without further authorization by the Owners, to recover from an Owner, by an action in debt in Small Claims Court and in the Civil Resolution Tribunal, money owing to the Strata Corporation.\"\n    }\n  ]\n}\n```"
+          }
+        },
+        {
+          "question": "Are there security concerns or garage door problems?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"security_concerns\": [\n    {\n      \"issue\": \"Unauthorized vehicle parked in assigned parking stall\",\n      \"status\": \"OPEN\",\n      \"confidence_score\": 0.9,\n      \"source_snippet\": \"An Owner, tenant or occupant who finds an unauthorized vehicle parked in his/ her assigned parking stall must notify the Strata Agent in writing.\"\n    },\n    {\n      \"issue\": \"Potential safety hazard from improper closure of fire doors\",\n      \"status\": \"MONITORING\",\n      \"confidence_score\": 0.8,\n      \"source_snippet\": \"Owners, Tenants and Occupants shall not do anything that will cause a safety hazard to the building and/or other residents including interfering with proper closure of fire doors...\"\n    }\n  ],\n  \"garage_door_problems\": [\n    {\n      \"issue\": \"Vehicles must wait for security gate to fully close\",\n      \"status\": \"OPEN\",\n      \"confidence_score\": 0.9,\n      \"source_snippet\": \"Residents entering or leaving the parking garage must wait until the security gate has fully closed before proceeding.\"\n    }\n  ]\n}\n```"
+          }
+        }
+      ]
+    },
+    "depreciation": {
+      "questions_count": 4,
+      "insights": [
+        {
+          "question": "What is the remaining useful life of major building components?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"remaining_useful_life\": null,\n  \"source_snippet\": \"The strata corporation must repair and maintain all of the following: common assets of the strata corporation; common property that has not been designated as limited common property; limited common property...\",\n  \"confidence_score\": 0.0\n}\n```"
+          }
+        },
+        {
+          "question": "What are the replacement cost estimates from the depreciation report?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"replacement_cost_estimates\": [\n    {\n      \"replacement_cost\": 70935000,\n      \"deductible\": 10640250,\n      \"unit_entitlement\": 11504,\n      \"confidence_score\": 1,\n      \"source_snippet\": \"$70,935,000 – replacement cost as per BFL’s Summary of Coverages\"\n    }\n  ]\n}\n```"
+          }
+        },
+        {
+          "question": "When does balcony waterproofing or membrane replacement need to happen?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"balcony_waterproofing_membrane_replacement\": {\n    \"need_for_replacement\": null,\n    \"conditions\": null,\n    \"status\": null,\n    \"confidence_score\": 0.0,\n    \"source_snippet\": \"No specific information regarding balcony waterproofing or membrane replacement is provided in the text.\"\n  }\n}\n```"
+          }
+        },
+        {
+          "question": "What is the current condition rating of the roof?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"roof_condition_rating\": null,\n  \"confidence_score\": 0,\n  \"source_snippet\": \"The content provided does not mention the current condition rating of the roof.\"\n}\n```"
+          }
+        }
+      ]
+    },
+    "climate_risk": {
+      "questions_count": 3,
+      "insights": [
+        {
+          "question": "What is the climate risk score or assessment for this location?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"climate_risk_assessment\": null,\n  \"confidence_score\": 0,\n  \"source_snippet\": \"No climate risk score or assessment is provided in the content.\"\n}\n```"
+          }
+        },
+        {
+          "question": "What is the wildfire risk level for this area?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"wildfire_risk_level\": null,\n  \"confidence_score\": 0,\n  \"source_snippet\": \"No information regarding wildfire risk level is present in the provided text.\"\n}\n```"
+          }
+        },
+        {
+          "question": "What is the extreme heat risk assessment?",
+          "answer": {
+            "raw_answer": "```json\n{\n  \"extreme_heat_risk_assessment\": null\n}\n```"
+          }
+        }
+      ]
+    }
+  },
+  "errors": []
+}
